@@ -93,6 +93,7 @@ debugging of JSON-RPC 2.0 web services
 - [Ethereum Classic](https://github.com/ethereumproject/wiki/wiki/JSON-RPC) - Ethereum Classic is an open-source, public, blockchain-based distributed computing platform featuring smart contract (scripting) functionality that was a result of the DAO fork.
 - [Ethereum](https://github.com/ethereum/wiki/wiki/JSON-RPC) - Ethereum is an open-source, public, blockchain-based distributed computing platform and operating system featuring smart contract (scripting) functionality. 
 - [FreeIPA](https://www.freeipa.org) - Manage Linux users and client hosts in your realm from one central location with CLI, Web UI or RPC access. Enable Single Sign On authentication for all your systems, services and applications. 
+- [Holosol](https://holosol.xyz) - Zero-signup 14-chain Solana and EVM JSON-RPC 2.0 gateway with x402 v2 pay-per-call settlement, WebSocket, Yellowstone gRPC, and free health probes.
 - [Kodi](https://kodi.wiki/view/JSON-RPC_API) - Kodi is a free media player that is designed to look great on your big screen TV but is just as home on a small screen.
 - [Litecoin](https://github.com/litecoin-project/litecoin) - Litecoin is a cryptocurrency that enables instant payments to anyone in the world and that can be efficiently mined with consumer-grade hardware.
 - [Microsoft Language Server](https://docs.microsoft.com/en-us/visualstudio/extensibility/language-server-protocol?view=vs-2017) - Underlying Language Server protocol for vscode
